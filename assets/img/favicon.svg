@@ -1,7 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <path d="M4 26 L14 6" stroke="#6C5CE7" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <path d="M14 6 L24 26" stroke="#14182B" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <circle cx="4" cy="26" r="3" fill="#128F82"/>
-  <circle cx="14" cy="6" r="3" fill="#C98A2C"/>
-  <circle cx="24" cy="26" r="3" fill="#6C5CE7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="74 -211 1760 1760">
+  <line x1="208" y1="668" x2="788" y2="90" stroke="#14182B" stroke-width="56" stroke-linecap="round"/>
+  <line x1="788" y1="90" x2="788" y2="668" stroke="#14182B" stroke-width="56" stroke-linecap="round"/>
+  <line x1="788" y1="668" x2="1368" y2="378" stroke="#14182B" stroke-width="56" stroke-linecap="round"/>
+  <line x1="1368" y1="378" x2="1368" y2="668" stroke="#14182B" stroke-width="56" stroke-linecap="round"/>
+  <line x1="1368" y1="668" x2="1368" y2="958" stroke="#14182B" stroke-width="56" stroke-linecap="round"/>
+  <line x1="1368" y1="378" x2="1700" y2="958" stroke="#14182B" stroke-width="56" stroke-linecap="round"/>
+  <line x1="1368" y1="668" x2="1700" y2="1248" stroke="#14182B" stroke-width="56" stroke-linecap="round"/>
+  <line x1="1700" y1="958" x2="1700" y2="1248" stroke="#14182B" stroke-width="56" stroke-linecap="round"/>
+  <circle cx="208" cy="668" r="125" fill="#FF6663" stroke="#14182B" stroke-width="22"/>
+  <circle cx="788" cy="90" r="125" fill="#FEB144" stroke="#14182B" stroke-width="22"/>
+  <circle cx="788" cy="668" r="125" fill="#FDFD97" stroke="#14182B" stroke-width="22"/>
+  <circle cx="1368" cy="378" r="125" fill="#9EE09E" stroke="#14182B" stroke-width="22"/>
+  <circle cx="1368" cy="668" r="125" fill="#9EC1CF" stroke="#14182B" stroke-width="22"/>
+  <circle cx="1368" cy="958" r="125" fill="#996633" stroke="#14182B" stroke-width="22"/>
+  <circle cx="1700" cy="958" r="125" fill="#CC99C9" stroke="#14182B" stroke-width="22"/>
+  <circle cx="1700" cy="1248" r="125" fill="#14182B" stroke="#14182B" stroke-width="22"/>
 </svg>
