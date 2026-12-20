@@ -18,8 +18,8 @@ mailing_list_subscribe_url: "https://groups.google.com/group/spectra-math/boxsub
 bluesky_url: "https://bsky.app/profile/lgbtmath.org"
 facebook_url: "https://www.facebook.com/groups/OutInMath/"
 council_email: "board@lgbtmath.org"
-# Bonfire merch store
-merch_url: "https://www.bonfire.com/org/spectra-the-association-for-lgbtq-mathematicians-991720827/"
+# Bonfire store
+store_url: "https://www.bonfire.com/org/spectra-the-association-for-lgbtq-mathematicians-991720827/"
 # Google Form used to join or update the Out List and Ally List
 list_signup_url: "https://docs.google.com/forms/d/e/1FAIpQLScLcxGm9u1ufGdYknxS_E0RuGY9BOubJ2OYXcVeAvrR3NL1_g/viewform"
 volunteer_form_url: "https://forms.gle/52cZxkAw47AvBfk97"
@@ -67,8 +67,8 @@ nav:
         url: /volunteer/
       - title: Mailing List
         url: /join/#mailing-list
-      - title: Merch
-        url: /merch/
+      - title: Store
+        url: /store/
   - title: Donate
     url: /donate/
     button: true
