@@ -1,0 +1,6 @@
+# Spectra newsletters, newest first.
+# To add one: put the PDF in /Newsletters/ and add an entry at the top.
+- title: Summer 2026 News & Events
+  season: Summer 2026
+  file: /Newsletters/Spectra-Newsletter-Summer-2026.pdf
+  summary: Recent updates and announcements from the Spectra community, including a job opening and Spectra's research session at JMM 2027.

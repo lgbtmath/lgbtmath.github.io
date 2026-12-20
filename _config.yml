@@ -37,6 +37,8 @@ nav:
         url: /history/
       - title: Resources
         url: /resources/
+      - title: Newsletter
+        url: /newsletter/
   - title: Events
     children:
       - title: Spectra Events
