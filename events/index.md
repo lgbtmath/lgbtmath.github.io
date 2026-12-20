@@ -14,23 +14,77 @@ description: Spectra events at the JMM, MathFest, SIAM meetings, and Spectra con
       <p class="lede">Spectra hosts receptions, special sessions, panels, workshops, and the Lavender Lecture at the Joint Mathematics Meetings, MathFest, and SIAM meetings, plus our own Spectra conferences.</p>
     </div>
 
-<h2 class="event-group">Spectra Events at the 2026 JMM</h2>
+<h2 class="event-group">Spectra Events at the 2027 JMM</h2>
+<p>January 12&ndash;15, 2027, McCormick Place, Chicago. See all of Spectra&rsquo;s sessions in the <a class="text-link" href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Program/1466">JMM 2027 program</a>.</p>
 <div class="grid grid--2 event-grid">
-  <div class="card card--wide">
-    <h3>Events, Times, &amp; Locations</h3>
-    <div class="embed"><iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTIJTYJsMzfUvgkO2CaYT4IWwQiVWypBJSLtyL3nFunXv7GSMpjSDLleTRpFmy-lHrUUyd1gV5y6pmf/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false" title="Events, Times, &amp; Locations" loading="lazy"></iframe></div>
+  <div class="card">
+    <p class="meta">Tuesday, January 12, 8:00 am &ndash; 12:00 pm, E451a (Level Four, Lakeside Center)</p>
+    <h3 class="card-title"><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Session/17712">Spectra Wikipedia Edit-a-Thon</a></h3>
+    <p>Wikipedia is one of the world&rsquo;s most visited websites, yet its content and editor base skew heavily male, limiting representation. We will train new editors from historically excluded backgrounds to contribute responsibly and broaden representation. Participants will improve and add biographies and photos of notable mathematicians from minoritized communities, increasing visibility and access to role models. This hands-on workshop includes live editing and resources for continued engagement.</p>
   </div>
-  <div class="card card--wide">
-    <h3>Special Session Day 1 Talks Schedule</h3>
-    <div class="embed"><iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTIJTYJsMzfUvgkO2CaYT4IWwQiVWypBJSLtyL3nFunXv7GSMpjSDLleTRpFmy-lHrUUyd1gV5y6pmf/pubhtml?gid=1607141712&amp;single=true&amp;widget=true&amp;headers=false" title="Special Session Day 1 Talks Schedule" loading="lazy"></iframe></div>
+  <div class="card">
+    <p class="meta">Tuesday, January 12, 1:00 pm &ndash; 3:30 pm, E264 (Level Two, Lakeside Center)</p>
+    <h3 class="card-title"><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Session/17471">Spectra Special Session on Research by LGBTQ+ and Allied Mathematicians, I</a></h3>
+    <p>Spectra&rsquo;s annual special session showcases the research of LGBTQ+ and allied mathematicians.</p><ul>
+     <li>1:00 pm: Accessibility in Math Courses in Higher Education &mdash; Jeffrey Kuan (Ohio State)</li>
+     <li>1:30 pm: Coherent BCK-algebras &mdash; Charles Evans (Washington &amp; Jefferson College)</li>
+     <li>2:00 pm: Infinite-Horizon Optimal Control of Jump-Diffusion Models for Pollution-Dependent Disasters &mdash; Joshu&eacute; Hel&iacute; Ricalde Guerrero (Lisbon School of Economics and Management)</li>
+     <li>2:30 pm: Discussion</li>
+     </ul><p>Organizer: Apoorva Mate (Penn State Brandywine)</p>
   </div>
-  <div class="card card--wide">
-    <h3>Special Session Day 2 Talk Schedule</h3>
-    <div class="embed"><iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTIJTYJsMzfUvgkO2CaYT4IWwQiVWypBJSLtyL3nFunXv7GSMpjSDLleTRpFmy-lHrUUyd1gV5y6pmf/pubhtml?gid=1728333305&amp;single=true&amp;widget=true&amp;headers=false" title="Special Session Day 2 Talk Schedule" loading="lazy"></iframe></div>
+  <div class="card">
+    <p class="meta">Wednesday, January 13, 8:00 am &ndash; 10:00 am, E264 (Level Two, Lakeside Center)</p>
+    <h3 class="card-title"><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Session/18248">Spectra Special Session on Research by LGBTQ+ and Allied Mathematicians, II</a></h3>
+    <ul>
+     <li>8:00 am: Adaptive dynamics of discriminate and indiscriminate mating &mdash; Benjamin Allen (Emmanuel College)</li>
+     <li>8:30 am: Mathematical Modeling of Luteinizing Hormone and Serum Testosterone in Men: Precursory to and Concurrent with Hormone Replacement Therapy &mdash; Parker Elliott Potter, Kara Maki, Nathaniel Barlow, and Steven Weinstein (Rochester Institute of Technology)</li>
+     <li>9:00 am: Optimal Biocontrol of Aphids with Piecewise-deterministic Predator Dynamics &mdash; Marissa Ann Gee (Kenyon College)</li>
+     <li>9:30 am: A metric boundary theory for Carnot groups &mdash; Nate Fisher (Swarthmore College)</li>
+     </ul><p>Organizer: Apoorva Mate (Penn State Brandywine)</p>
+  </div>
+  <div class="card">
+    <p class="meta">Wednesday, January 13, 7:00 pm &ndash; 9:00 pm, Great Lakes Ballroom F/G (Level 2, Marriott Marquis Chicago)</p>
+    <h3 class="card-title"><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Session/17473">Spectra&rsquo;s Annual Reception for LGBTQ+ Mathematicians</a></h3>
+    <p>This reception is one of Spectra&rsquo;s annual social events for LGBTQ+ mathematicians and their allies. It will be a great time to socialize, meet each other, and learn more about our organization and its new directions.</p>
+  </div>
+  <div class="card">
+    <p class="meta">Thursday, January 14, 10:30 am &ndash; 12:00 pm, E350 (Level Three, Lakeside Center)</p>
+    <h3 class="card-title"><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Session/17474">Spectra Panel on Meet &amp; Match: Connecting Mentors and Mentees</a></h3>
+    <p>Join us for a Spectra Mentor&ndash;Mentee Meet-Up dedicated to building mentoring connections for LGBTQ+ mathematicians and allies. We&rsquo;ll host guided, small-group conversations focused on navigating careers in mathematics, finding community, and building supportive professional relationships. The session is designed as a first meeting space to help potential mentors and mentees connect, share their professional goals, and explore possible mentorship matches for participants at all career stages.</p>
+  </div>
+  <div class="card">
+    <p class="meta">Thursday, January 14, 3:00 pm &ndash; 3:50 pm, E450 (Level Four, Lakeside Center)</p>
+    <h3 class="card-title"><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Session/17472">Spectra Lavender Lecture: Daniel Reinholz (San Diego State University)</a></h3>
+    <p><em>Reclaiming Mathematics: Hidden Histories of Disability, Neurodivergence, Illness, and Trauma</em></p>
+  </div>
+  <div class="card">
+    <p class="meta">Friday, January 15, 10:30 am &ndash; 12:00 pm, E451a (Level Four, Lakeside Center)</p>
+    <h3 class="card-title"><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Session/17475">Spectra Storytelling Session: LGBTQ+ Voices in Mathematics</a></h3>
+    <p>Spectra invites you to a storytelling session featuring LGBTQ+ mathematicians sharing personal experiences across academia, industry, and beyond. Speakers will reflect on belonging, mentorship, challenges, and community in the mathematical sciences.</p><p>Moderator: Apoorva Mate (Penn State Brandywine)</p>
   </div>
 </div>
 
 <h2 class="event-group">Past events</h2>
+<details class="disclosure event-year">
+  <summary>2026</summary>
+  <div class="disclosure__body">
+  <h3 class="event-subgroup">Spectra Events at the 2026 JMM</h3>
+<div class="grid grid--2 event-grid">
+  <div class="card card--wide">
+    <h4 class="card-title">Events, Times, &amp; Locations</h4>
+    <div class="embed"><iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTIJTYJsMzfUvgkO2CaYT4IWwQiVWypBJSLtyL3nFunXv7GSMpjSDLleTRpFmy-lHrUUyd1gV5y6pmf/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false" title="Events, Times, &amp; Locations" loading="lazy"></iframe></div>
+  </div>
+  <div class="card card--wide">
+    <h4 class="card-title">Special Session Day 1 Talks Schedule</h4>
+    <div class="embed"><iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTIJTYJsMzfUvgkO2CaYT4IWwQiVWypBJSLtyL3nFunXv7GSMpjSDLleTRpFmy-lHrUUyd1gV5y6pmf/pubhtml?gid=1607141712&amp;single=true&amp;widget=true&amp;headers=false" title="Special Session Day 1 Talks Schedule" loading="lazy"></iframe></div>
+  </div>
+  <div class="card card--wide">
+    <h4 class="card-title">Special Session Day 2 Talk Schedule</h4>
+    <div class="embed"><iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTIJTYJsMzfUvgkO2CaYT4IWwQiVWypBJSLtyL3nFunXv7GSMpjSDLleTRpFmy-lHrUUyd1gV5y6pmf/pubhtml?gid=1728333305&amp;single=true&amp;widget=true&amp;headers=false" title="Special Session Day 2 Talk Schedule" loading="lazy"></iframe></div>
+  </div>
+</div>
+  </div>
+</details>
 <details class="disclosure event-year">
   <summary>2025</summary>
   <div class="disclosure__body">
