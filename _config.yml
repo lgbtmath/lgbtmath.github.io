@@ -49,14 +49,14 @@ nav:
         url: /events/add/
   - title: Community
     children:
+      - title: Member Sign In
+        url: /members/sign-in/
+      - title: Member Directory
+        url: /members/directory/
       - title: Out List
         url: /outlist/
       - title: Institutional Members
         url: /institutional-members/
-      - title: Member Directory
-        url: /members/directory/
-      - title: Member Sign In
-        url: /members/sign-in/
   - title: Get Involved
     children:
       - title: Join
