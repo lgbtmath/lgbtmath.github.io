@@ -55,6 +55,8 @@ nav:
         url: /members/directory/
       - title: Out List
         url: /outlist/
+      - title: Ally List
+        url: /ally-list/
       - title: Institutional Members
         url: /institutional-members/
   - title: Get Involved

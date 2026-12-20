@@ -63,7 +63,7 @@ permalink: /
     <div class="grid grid--3">
       <div>
         <h3>Visibility</h3>
-        <p>The <a class="text-link" href="{{ '/outlist/' | relative_url }}">Out List</a> shows that LGBTQ+ mathematicians are everywhere, and help people learn about the climate at universities.</p>
+        <p>The <a class="text-link" href="{{ '/outlist/' | relative_url }}">Out List</a> and <a class="text-link" href="{{ '/ally-list/' | relative_url }}">Ally List</a> show that LGBTQ+ mathematicians are everywhere, and help people learn about the climate at universities.</p>
       </div>
       <div>
         <h3>Community</h3>
@@ -79,10 +79,14 @@ permalink: /
 
 <section class="section">
   <div class="wrap">
-    <div class="grid grid--2">
+    <div class="grid grid--3">
       <div class="stat">
         <span class="stat__num">{{ site.data.outlist | size }}</span>
         <p>mathematicians on the Out List.</p>
+      </div>
+      <div class="stat">
+        <span class="stat__num">{{ site.data.allylist | size }}</span>
+        <p>mathematicians on the Ally List.</p>
       </div>
       <div class="stat">
         <span class="stat__num">1995</span>

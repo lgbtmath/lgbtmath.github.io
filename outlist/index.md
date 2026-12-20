@@ -16,7 +16,7 @@ description: LGBTQ+ mathematicians who have chosen to be listed publicly.
     </div>
 
     <div class="callout" style="margin-bottom:2rem;">
-      <p><strong>The Out List is moving.</strong> We are shifting the Out List to our <a class="text-link" href="{{ '/members/directory/' | relative_url }}">Member Directory</a> on MembershipWorks, and are no longer adding new names to the list below. To be listed or to update your listing, <a class="text-link" href="{{ '/members/join/' | relative_url }}">join Spectra</a> or <a class="text-link" href="{{ '/members/sign-in/' | relative_url }}">sign in</a> to manage your member profile.</p>
+      <p><strong>The Out and Ally Lists are moving.</strong> We are shifting the Out List and <a class="text-link" href="{{ '/ally-list/' | relative_url }}">Ally List</a> to our <a class="text-link" href="{{ '/members/directory/' | relative_url }}">Member Directory</a> on MembershipWorks, and are no longer adding new names to the lists below. To be listed or to update your listing, <a class="text-link" href="{{ '/members/join/' | relative_url }}">join Spectra</a> or <a class="text-link" href="{{ '/members/sign-in/' | relative_url }}">sign in</a> to manage your member profile.</p>
     </div>
 
     <h2 style="font-size:1.2rem;">Legend</h2>

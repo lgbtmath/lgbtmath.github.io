@@ -30,6 +30,7 @@ assets/css/site.css     all styling — see "Design system" below
 assets/js/main.js       just the mobile-nav toggle
 index.md             Home
 outlist/index.md     Out List (entries come from _data/outlist.yml)
+ally-list/index.md   Ally List (entries come from _data/allylist.yml)
 council/index.md      Council (people come from _data/council.yml)
 board/index.md        Board (current and former Board members)
 resources/index.md    Resources (bylaws, Advocacy Committee)
