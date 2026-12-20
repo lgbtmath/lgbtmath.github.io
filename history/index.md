@@ -37,8 +37,7 @@ description: The origins of Spectra, an organization for LGBT mathematicians.
         <ul>
           <li><a href="https://www.oyez.org/cases/1995/94-1039">Oral arguments at the Supreme Court</a></li>
           <li><a href="{{ '/NoticesArticle/Opinion.pdf' | relative_url }}">US Supreme Court decision majority opinion</a></li>
-          <!-- TODO: the "Magazine article about Jean Dubofsky" file was missing from lgbtmath.org (404); re-add it under /NoticesArticle/ and link it here. -->
-          <li>Magazine article about Jean Dubofsky, the plaintiff's lawyer (available in the <a href="https://drive.google.com/open?id=1sEZ9xpea3pcwOYZDfw0YpWiQ0fR169Vj">Google Drive folder</a>)</li>
+          <li><a href="{{ '/NoticesArticle/Dubofsky.pdf' | relative_url }}">Magazine article about Jean Dubofsky</a>, the plaintiff's lawyer</li>
         </ul>
       </div>
       <div class="card">

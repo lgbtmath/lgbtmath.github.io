@@ -9,7 +9,7 @@ and hosts for free directly from a repo — no server, database, or build
 pipeline to maintain.
 
 Content was migrated from the original lgbtmath.org site (October 2026).
-Remaining gaps are marked with `TODO` comments in the page source.
+
 
 ## Pages
 
@@ -129,10 +129,10 @@ Skip-to-content link, visible focus outlines, semantic headings, a
 decorative SVG. Keep these when you edit — they're cheap to keep and easy to
 break by accident.
 
-## Going live on lgbtmath.org
+## Hosting
 
-The site deploys to https://hooverap.github.io/prism-site/ through
-`.github/workflows/jekyll.yml` on every push to `main`. To move it to the real
-domain: set `url: "https://www.lgbtmath.org"` and `baseurl: ""` in `_config.yml`, add
-`www.lgbtmath.org` as the custom domain under Settings → Pages, and point the
-domain's DNS at GitHub Pages (and remove it from the old site's repo first).
+The live site is www.lgbtmath.org, served by GitHub Pages from the `master`
+branch of [lgbtmath/lgbtmath.github.io](https://github.com/lgbtmath/lgbtmath.github.io).
+GitHub builds it with Jekyll on every push. The `CNAME` file holds the custom
+domain, and `_config.yml` has `url: "https://www.lgbtmath.org"` and `baseurl: ""`.
+The history of the old hand-written site is kept in that repository's history.

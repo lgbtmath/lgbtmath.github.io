@@ -1,6 +1,9 @@
 ---
 title: Home
 permalink: /
+redirect_from:
+  - /About.html
+  - /Spectra.html
 ---
 
 <section class="hero">

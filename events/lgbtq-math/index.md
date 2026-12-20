@@ -1,6 +1,8 @@
 ---
 title: LGBTQ+ Math Events
 permalink: /events/lgbtq-math/
+redirect_from:
+  - /LGBTConferences.html
 description: Conferences, workshops, and gatherings for LGBTQ+ mathematicians beyond Spectra's own events.
 ---
 

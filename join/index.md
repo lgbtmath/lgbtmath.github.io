@@ -3,6 +3,7 @@ title: Join
 permalink: /join/
 redirect_from:
   - /membership.html
+  - /Affiliates.html
 description: Individual, Affiliate, and Student Chapter membership in Spectra, plus the mailing list.
 ---
 
@@ -55,9 +56,7 @@ description: Individual, Affiliate, and Student Chapter membership in Spectra, p
         </ul>
         <p>After receipt of your application materials, the Membership Chair will bring your application to the next Board Meeting. You should hear shortly thereafter! There is no cost associated with forming or maintaining a Spectra student chapter.</p>
         <p>If you need to update your bylaws, change officers or faculty advisor, or dissolve your chapter, please fill out the <a href="{{ '/StudentChapters/Spectra_Student_Chapter_Update_Form.pdf' | relative_url }}">Update Form</a>.</p>
-        <!-- TODO: the Immediate Dissolution Form PDF was missing from lgbtmath.org (404). Add it to /StudentChapters/ and restore this sentence:
-        If you need to immediately dissolve your chapter, please fill out the Immediate Dissolution Form. -->
-        <p>If you need to immediately dissolve your chapter, please contact the <a href="mailto:membership@lgbtmath.org">Membership Chair</a>.</p>
+        <p>If you need to immediately dissolve your chapter, please fill out the <a href="{{ '/StudentChapters/Spectra Student Chapter Immediate Dissolution Form.pdf' | relative_url }}">Immediate Dissolution Form</a>.</p>
       </div>
       <div class="card">
         <h3>Supporting student chapters</h3>

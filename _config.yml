@@ -4,12 +4,9 @@ description: >-
   Spectra is the association for LGBTQ+ mathematicians and their allies,
   building recognition and community for gender and sexual minority
   mathematicians.
-# Leave empty while the site is served from hooverap.github.io/prism-site.
-# When lgbtmath.org points here, set this to "https://www.lgbtmath.org".
-url: ""
-# The site lives under /prism-site on hooverap.github.io. Set this to "" when
-# lgbtmath.org (a custom domain at the root) points here.
-baseurl: "/prism-site"
+# The site is served at the root of www.lgbtmath.org (see the CNAME file).
+url: "https://www.lgbtmath.org"
+baseurl: ""
 
 ein: "99-1720827"
 donate_url: "https://secure.givelively.org/donate/spectra-the-association-for-lgbtq-mathematicians"

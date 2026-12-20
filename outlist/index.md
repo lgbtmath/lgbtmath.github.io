@@ -3,6 +3,7 @@ title: Out List
 permalink: /outlist/
 redirect_from:
   - /People.html
+  - /MorePeople.html
 description: LGBTQ+ mathematicians who have chosen to be listed publicly.
 ---
 
