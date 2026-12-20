@@ -83,6 +83,11 @@ defaults:
       path: ""
     values:
       layout: default
+  # Archived copy of the pre-2026 hand-written site, kept as-is.
+  - scope:
+      path: "old-site"
+    values:
+      sitemap: false
 
 exclude:
   - README.md

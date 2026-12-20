@@ -11,7 +11,8 @@ redirect_from:
     <div>
       <p class="hero__eyebrow">Welcome to Spectra</p>
       <h1>Spectra, the Association for LGBTQ+ Mathematicians.</h1>
-      <p class="lede">Welcome to the website for LGBTQ+ mathematicians and their allies. This arose from a need for recognition and community for Gender and Sexual Minority mathematicians, and we hope that this will be a resource for our community. Check back as our organization grows and evolves!</p>
+      <p class="lede">Welcome to the website for Spectra, the Association for LGBTQ+ Mathematicians. We are a dedicated non-profit that advocates for the rights of LGBTQ+ people in mathematics and pursues programming that fosters belonging in mathematics.</p>
+      <p>As of December 2026, we have transitioned to this new site. The old site can be found <a class="text-link" href="{{ '/old-site/' | relative_url }}">here</a>. If you have any comments, feel free to reach the Tech Committee at <a class="text-link" href="mailto:alexhoover@lgbtmath.org">alexhoover@lgbtmath.org</a>.</p>
       <div class="hero__actions">
         <a class="btn" href="{{ '/join/' | relative_url }}">Join Spectra</a>
         <a class="btn btn--ghost" href="{{ '/outlist/' | relative_url }}">See the Out List</a>
