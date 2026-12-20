@@ -37,7 +37,7 @@ description: Spectra's institutional members and the Ally List.
     <div class="section__head">
       <p class="section__kicker">Ally List</p>
       <h2>Mathematicians who self-identify as allies</h2>
-      <p>We invite individuals to self-identify as allies to the LGBTQ+ community by filling out <a class="text-link" href="{{ site.list_signup_url }}">this form</a>.</p>
+      <p>We are shifting the Ally List to our <a class="text-link" href="{{ '/members/directory/' | relative_url }}">Member Directory</a> on MembershipWorks, and are no longer adding new names to the list below. To be listed or to update your listing, <a class="text-link" href="{{ '/members/join/' | relative_url }}">join Spectra</a> or <a class="text-link" href="{{ '/members/sign-in/' | relative_url }}">sign in</a> to manage your member profile.</p>
     </div>
 
     {% include list-legend.html %}
