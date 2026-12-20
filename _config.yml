@@ -51,10 +51,8 @@ nav:
     children:
       - title: Out List
         url: /outlist/
-      - title: Ally List
-        url: /allyship/#ally-list
       - title: Institutional Members
-        url: /allyship/#institutional-members
+        url: /institutional-members/
       - title: Member Directory
         url: /members/directory/
       - title: Member Sign In

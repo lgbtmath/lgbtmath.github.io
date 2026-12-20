@@ -26,7 +26,7 @@ description: Individual, Affiliate, and Student Chapter membership in Spectra, p
         <h3>Affiliate membership</h3>
         <p>Academic institutions and other organizations are welcome to join as Affiliates. Members are asked to affirm the following statement:</p>
         <blockquote>As an institutional/corporate member of Spectra, we pledge to support and encourage LGBTQ+ individuals in mathematics, by working to create an inclusive and affirming environment that supports the well-being and professional development of LGBTQ+ mathematicians. We join the work creating a time when LGBTQ+ mathematicians are able to bring their whole selves to the mathematical community.</blockquote>
-        <p>See our current <a href="{{ '/allyship/#institutional-members' | relative_url }}">institutional members</a>.</p>
+        <p>See our current <a href="{{ '/institutional-members/' | relative_url }}">institutional members</a>.</p>
       </div>
       <div class="card">
         <p class="meta">For students</p>

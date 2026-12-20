@@ -35,7 +35,7 @@ board/index.md        Board (current and former Board members)
 resources/index.md    Resources (bylaws, Advocacy Committee)
 events/index.md       Events
 join/index.md         Join
-allyship/index.md     Allyship (Ally List entries come from _data/allylist.yml)
+institutional-members/index.md  Institutional Members
 volunteer/index.md    Volunteer
 donate/index.md        Donate
 history/index.md       History
