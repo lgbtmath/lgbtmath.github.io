@@ -8,7 +8,7 @@ description: Mathematicians who self-identify as allies to the LGBTQ+ community.
   <div class="wrap">
     <div class="section__head">
       <p class="section__kicker">Visibility</p>
-      <h1>Ally List</h1>
+      <h1>The Ally List</h1>
       <p class="lede">Mathematicians who self-identify as allies to the LGBTQ+ community.</p>
     </div>
 
