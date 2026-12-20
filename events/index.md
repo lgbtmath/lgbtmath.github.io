@@ -29,8 +29,12 @@ description: Spectra events at the JMM, MathFest, SIAM meetings, and Spectra con
      <li>1:00 pm: Accessibility in Math Courses in Higher Education &mdash; Jeffrey Kuan (Ohio State)</li>
      <li>1:30 pm: Coherent BCK-algebras &mdash; Charles Evans (Washington &amp; Jefferson College)</li>
      <li>2:00 pm: Infinite-Horizon Optimal Control of Jump-Diffusion Models for Pollution-Dependent Disasters &mdash; Joshu&eacute; Hel&iacute; Ricalde Guerrero (Lisbon School of Economics and Management)</li>
-     <li>2:30 pm: Discussion</li>
      </ul><p>Organizer: Apoorva Mate (Penn State Brandywine)</p>
+  </div>
+  <div class="card">
+    <p class="meta">Tuesday, January 12, 2:30 pm &ndash; 3:30 pm, E264 (Level Two, Lakeside Center)</p>
+    <h3 class="card-title">Spectra Business Meeting</h3>
+    <p>Spectra&rsquo;s annual business meeting, held in the same room right after the first special session.</p>
   </div>
   <div class="card">
     <p class="meta">Wednesday, January 13, 8:00 am &ndash; 10:00 am, E264 (Level Two, Lakeside Center)</p>
