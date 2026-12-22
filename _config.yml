@@ -15,6 +15,10 @@ mailing_list_subscribe_url: "https://groups.google.com/group/spectra-math/boxsub
 bluesky_url: "https://bsky.app/profile/lgbtmath.org"
 facebook_url: "https://www.facebook.com/groups/OutInMath/"
 council_email: "board@lgbtmath.org"
+# GoatCounter analytics: put your site code here (the "spectra" in
+# spectra.goatcounter.com). Leave blank to turn analytics off.
+goatcounter: ""
+
 # Bonfire store
 store_url: "https://www.bonfire.com/org/spectra-the-association-for-lgbtq-mathematicians-991720827/"
 # Google Form used to join or update the Out List and Ally List
