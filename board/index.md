@@ -16,7 +16,7 @@ description: Spectra's Board, its governing body.
     <div class="card prose">
       <h2 style="font-size:1.4rem;">Current Board</h2>
       <ul class="plain-list">
-        <li>Mike Hill (President, ex officio)</li>
+        <li>Alexander Hoover (President, ex officio)</li>
         <li>Emily Riehl (term ending in 2027)</li>
         <li>Julie Blackwood (term ending in 2028)</li>
         <li>Dev Dabke (term ending in 2029)</li>
