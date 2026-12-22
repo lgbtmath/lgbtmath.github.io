@@ -1,6 +1,38 @@
 # Spectra newsletters, newest first.
 # To add one: put the PDF in /Newsletters/ and add an entry at the top.
+- title: Winter 2026–27 News & Events
+  season: Winter 2026–27
+  file: /Newsletters/Spectra-Newsletter-Winter-2026-27.pdf
+  summary: Introducing Spectra's new website and MembershipWorks membership system, the move of the Out and Ally Lists to the Member Directory, the new Spectra store, and community announcements.
 - title: Summer 2026 News & Events
   season: Summer 2026
   file: /Newsletters/Spectra-Newsletter-Summer-2026.pdf
   summary: Recent updates and announcements from the Spectra community, including a job opening and Spectra's research session at JMM 2027.
+- title: Winter 2025–26 News & Events
+  season: Winter 2025–26
+  file: /Newsletters/Spectra-Newsletter-Winter-2025-26.pdf
+  summary: Election results and Council leadership, Spectra's events at JMM 2026 in Washington, DC, including the Lavender Lecture by Matthew Voigt, and student chapter news.
+- title: Winter 2024–25 News & Events
+  season: Winter 2024–25
+  file: /Newsletters/Spectra-Newsletter-Winter-2024-25.pdf
+  summary: Spectra's events at JMM 2025 in Seattle, including the Lavender Lecture by Emmy Murphy, plus upcoming conferences and workshops, announcements and student chapters.
+- title: Summer 2024 News & Events
+  season: Summer 2024
+  file: /Newsletters/Spectra-Newsletter-Summer-2024.pdf
+  summary: Pride Month highlights, the Spectra Survey of Mathematics Conference, events at the SIAM Annual Meeting and MathFest, and community announcements.
+- title: Winter 2023–24 News & Events
+  season: Winter 2023–24
+  file: /Newsletters/Spectra-Newsletter-Winter-2023-24.pdf
+  summary: Incoming committee chairs and leadership, Lavender Lecture nominations, Spectra's events at JMM 2024, upcoming conferences and student chapters.
+- title: Winter 2022–23 News & Events
+  season: Winter 2022–23
+  file: /Newsletters/Spectra-Newsletter-Winter-2022-23.pdf
+  summary: Spectra's events at JMM 2023, including the Lavender Lecture by Luis Leyva, changes to Spectra's leadership structure, and other queer math events.
+- title: Spring 2022 News & Events
+  season: Spring 2022
+  file: /Newsletters/Spectra-Newsletter-Spring-2022.pdf
+  summary: Spectra's program for the online JMM 2022, including the first Lavender Lecture by Autumn Kent, changes to Spectra's leadership, and other queer math events.
+- title: Summer 2021 News & Events
+  season: Summer 2021
+  file: /Newsletters/Spectra-Newsletter-Summer-2021.pdf
+  summary: The first Spectra newsletter, covering work on trans-inclusive naming policies with publishers and Spectra's plans as a new organizing partner of the Joint Mathematics Meetings.
